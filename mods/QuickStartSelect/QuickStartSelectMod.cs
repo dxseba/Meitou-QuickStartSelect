@@ -15,6 +15,7 @@ public sealed class QuickStartSelectMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         var settings = new QssSettings();
         var group = context.AddSettings(settings);
         AddTranslations(context);

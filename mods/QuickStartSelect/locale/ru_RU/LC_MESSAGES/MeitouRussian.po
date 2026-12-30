@@ -1,0 +1,186 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Name"
+msgstr "Имя"
+
+msgid "By name"
+msgstr "По названию"
+
+msgid "Difficulty"
+msgstr "Сложность"
+
+msgid "By difficulty"
+msgstr "По сложности"
+
+msgid "All races"
+msgstr "Все расы"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "Replace the game's start selection window with the list."
+msgstr "Замените окно выбора старта игры списком."
+
+msgid "Confirm before starting"
+msgstr "Подтвердить перед началом"
+
+msgid "Ask before starting the game, so a stray double click does not start it."
+msgstr "Спросите, прежде чем начать игру, так что двойной щелчок не запускает ее."
+
+msgid "Right click resets an option"
+msgstr "Right click Resets Опция"
+
+msgid "Right click on a line of the advanced options returns its default value."
+msgstr "Правильный клик по строке расширенных опций возвращает его значение по умолчанию."
+
+msgid "Text colour"
+msgstr "Цвет текста"
+
+msgid "auto - by the interface palette: dark text on the vanilla parchment, "
+msgstr "авто - по палитре интерфейса: темный текст на ванильном пергаменте, "
+
+msgid "light on dark interfaces. If the text is hard to read with your interface, pick light or dark. Applies when the window opens."
+msgstr "Свет на темных интерфейсах. Если текст трудно читать с помощью интерфейса, выберите светлый или темный. Применяется, когда окно открывается."
+
+msgid "Layout"
+msgstr "планировка"
+
+msgid "Wide"
+msgstr "Широкий"
+
+msgid "Compact"
+msgstr "компактный"
+
+msgid "Window"
+msgstr "окно"
+
+msgid "Wide: list on the left, description on the right. Compact: a "
+msgstr "Широкий: список слева, описание справа. Компактный: а "
+
+msgid "narrow window, description under the list. The first button in the window switches it too."
+msgstr "узкое окно, описание под списком. Первая кнопка в окне также переключает его."
+
+msgid "Sort"
+msgstr "сортировать"
+
+msgid "Order of the list. The buttons in the window switch it too; pressing the active one reverses the order."
+msgstr "Порядок составления списка. Кнопки в окне также переключают его; нажатие активной переворачивает порядок."
+
+msgid "Reverse order"
+msgstr "Обратный порядок"
+
+msgid "Z-A, or hardest first."
+msgstr "Z-A, или тяжелее всего."
+
+msgid "Wide view width, %"
+msgstr "Широкий обзор, %"
+
+msgid "Width of the wide window, in percent of the screen width."
+msgstr "Ширина широкого окна, в процентах от ширины экрана."
+
+msgid "Window size"
+msgstr "Размер окна"
+
+msgid "Compact view width, %"
+msgstr "Ширина компактного обзора, %"
+
+msgid "Width of the compact window, in percent of the screen width."
+msgstr "Ширина компактного окна, в процентах от ширины экрана."
+
+msgid "Window height, %"
+msgstr "Высота окон, %"
+
+msgid "Height of the window, in percent of the screen height."
+msgstr "Высота окна, в процентах от высоты экрана."
+
+msgid "Difficulties of starts from other mods to show in this colour and sort as this level. Several - separated by commas; "
+msgstr "Трудности начинаются с других модов, чтобы показать в этом цвете и сортировать как этот уровень. Несколько — разделены запятыми; "
+
+msgid "part of the word is enough."
+msgstr "Одной части этого слова достаточно."
+
+msgid "Very easy (green)"
+msgstr "Очень просто (зеленый)"
+
+msgid "Custom difficulties"
+msgstr "Обычные трудности"
+
+msgid "Easy (light green)"
+msgstr "Легкий (светло-зеленый)"
+
+msgid "Normal (yellow)"
+msgstr "Нормальный (желтый)"
+
+msgid "Above normal (orange)"
+msgstr "Выше нормы (оранжевый)"
+
+msgid "Hard (red-orange)"
+msgstr "Жесткий (красно-оранжевый)"
+
+msgid "Very hard (red)"
+msgstr "Очень твердый (красный)"
+
+msgid "Detailed log"
+msgstr "Детальный журнал"
+
+msgid "Details in the game's log: every start with its difficulty and races."
+msgstr "Подробности в журнале игры: каждый старт со своей сложностью и гонками."
+
+msgid "Diagnostics"
+msgstr "Диагностика"
+
+msgid "Human (random)"
+msgstr "Человек (случайно)"
+
+msgid "Play Style:"
+msgstr "Стиль игры:"
+
+msgid "popup:Towns"
+msgstr "Исполнитель:Towns"
+
+msgid "popup:Relations"
+msgstr "Popup: отношения"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "Choose your beginning"
+msgstr "Выберите свое начало"
+
+msgid "Compact view"
+msgstr "Компактный вид"
+
+msgid "Wide view"
+msgstr "Широкий обзор"
+
+msgid "sort:By name"
+msgstr "Название: By Name"
+
+msgid "sort:By difficulty"
+msgstr "Оригинальное название: By Hardicity"
+
+msgid "popup:Races"
+msgstr "Исполнитель: Races"
+
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Begin"
+msgstr "Начинай."
+
+msgid "Random start"
+msgstr "Случайный старт"
+
+msgid "Advanced options"
+msgstr "Расширенные варианты"
+
+
+msgid "SortDesc"
+msgstr "Сортдек"
+
+msgid "Begin a new game with this start?"
+msgstr "Начните новую игру с этого старта."
